@@ -1,2 +1,2 @@
-# NAME:
-# STUDENT ID:
+# NAME: พลอยภูพิงค์ จันทร์ตะมะ
+# STUDENT ID: 690610708
